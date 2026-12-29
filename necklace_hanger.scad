@@ -16,8 +16,7 @@ function arc_pts(c, r, a0, a1, n=12) = [
 function centerline() = concat(
     [[-U_W/2 - ARM, 0]],
     arc_pts([-U_W/2 - FILLET, FILLET], FILLET, 270, 360),
-    arc_pts([-U_W/2 + FILLET, U_H - FILLET], FILLET, 180, 90),
-    arc_pts([ U_W/2 - FILLET, U_H - FILLET], FILLET, 90, 0),
+    arc_pts([0, U_H - U_W/2], U_W/2, 180, 0, 24),
     arc_pts([ U_W/2 + FILLET, FILLET], FILLET, 180, 270),
     [[U_W/2 + ARM, 0]]
 );
